@@ -349,7 +349,7 @@
   "wrapped": {
     "enabled": true,
     "availableYears": [2026],
-    "startDate": "12-10",
+    "startDate": "12-09",
     "endDate": "01-31"
   }
 }
