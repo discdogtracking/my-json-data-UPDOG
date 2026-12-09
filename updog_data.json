@@ -345,9 +345,11 @@
       "showRankings": true
       }
     }
-  ]
+  ],
+  "wrapped": {
+    "enabled": true,
+    "availableYears": [2026],
+    "startDate": "12-10",
+    "endDate": "01-31"
+  }
 }
-
-
-
-
