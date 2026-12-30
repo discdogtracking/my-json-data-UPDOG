@@ -324,17 +324,6 @@
 
   "updifYears": [
     {
-      "year": 2026,
-      "official": false,
-      "visible": false,
-      "displayName": "UPDIF 2026",
-      "seasonalInfo": {
-        "start": "2025-01-01",
-        "end": "2025-12-31",
-      "showRankings": false
-      }
-    },
-    {
       "year": 2027,
       "official": true,
       "visible": true,
@@ -344,12 +333,23 @@
         "end": "2026-12-31",
       "showRankings": true
       }
+    },
+    {
+      "year": 2028,
+      "official": false,
+      "visible": false,
+      "displayName": "UPDIF 2028",
+      "seasonalInfo": {
+        "start": "2027-01-01",
+        "end": "2027-12-31",
+      "showRankings": false
+      }
     }
   ],
   "wrapped": {
     "enabled": true,
     "availableYears": [2026],
-    "startDate": "12-09",
+    "startDate": "12-10",
     "endDate": "01-31"
   }
 }
