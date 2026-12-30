@@ -153,11 +153,11 @@
     },
     {
       "game": "Spaced Out Level Two",
-      "bronze": 200.0,
-      "silver": 400.0,
-      "gold": 600.0,
-      "platinum": 1000.0,
-      "unobtanium": 2000.0
+      "bronze": 300.0,
+      "silver": 600.0,
+      "gold": 1200.0,
+      "platinum": 2500.0,
+      "unobtanium": 4000.0
     },
     {
       "game": "Throw N Go Level One",
@@ -169,11 +169,11 @@
     },
     {
       "game": "Throw N Go Level Two",
-      "bronze": 100.0,
-      "silver": 200.0,
-      "gold": 300.0,
-      "platinum": 500.0,
-      "unobtanium": 1000.0
+      "bronze": 200.0,
+      "silver": 500.0,
+      "gold": 1000.0,
+      "platinum": 2000.0,
+      "unobtanium": 4000.0
     },
     {
       "game": "Time Warp Level One",
